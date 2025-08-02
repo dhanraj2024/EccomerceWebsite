@@ -1,0 +1,111 @@
+/* Reset default margin and set full height */
+/* html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #e8f5e9, #f1f8e9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+} */
+
+/* Centering the login container */
+.login-container {
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 128, 0, 0.2);
+  width: 100%;
+  max-width: 400px;
+  animation: fadeInUp 0.6s ease;
+  margin-left: 550px;
+
+}
+
+/* Heading */
+.login-container h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Form */
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input groups */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #2e7d32;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #a5d6a7;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+  outline: none;
+}
+
+/* Button */
+.btn-login {
+  padding: 12px;
+  background: linear-gradient(to right, #43a047, #66bb6a);
+  color: #fff;
+  font-weight: bold;
+  font-size: 17px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-login:hover {
+  background: linear-gradient(to right, #2e7d32, #43a047);
+  box-shadow: 0 0 12px rgba(46, 125, 50, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Animation for appearance */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive layout */
+@media (max-width: 480px) {
+  .login-container {
+    padding: 30px 20px;
+  }
+
+  .login-container h2 {
+    font-size: 24px;
+  }
+
+  .btn-login {
+    font-size: 16px;
+  }
+}

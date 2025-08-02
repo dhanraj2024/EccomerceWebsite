@@ -1,0 +1,48 @@
+.product-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #e8f5e9, #f1fff5);
+}
+
+.product-card {
+  background: #ffffff;
+  border: 2px solid #4caf50;
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+  box-shadow: 0 10px 25px rgba(0, 128, 0, 0.2);
+  font-family: 'Segoe UI', sans-serif;
+  color: #2e7d32;
+  text-align: center;
+}
+
+.product-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.product-title {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+}
+
+.product-price,
+.product-category,
+.product-warranty,
+.product-rating,
+.product-return {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 14px 0;
+  text-align: left;
+}

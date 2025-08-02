@@ -1,0 +1,266 @@
+/* ========== Background animation for the body or section ========== */
+body {
+  background: linear-gradient(120deg, #f1fdf8, #fefdf9);
+  animation: gradientShift 10s ease infinite;
+  margin: 0;
+  margin-top: 1500px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+   background: linear-gradient(to right, #e0f2f1, #a5f0c5);
+}
+
+/* Animated gradient shift */
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* ====== Product Grid Layout ====== */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  animation: fadeSlideIn 0.8s ease-out forwards;
+  position: relative;
+  z-index: 2;
+}
+
+/* ========== Section Container ========== */
+.product-section {
+  position: relative;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* ========== Background Video ========== */
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(0.4) blur(2px);
+  animation: slowZoom 60s ease-in-out infinite alternate;
+}
+
+@keyframes slowZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.05);
+  }
+}
+
+/* ====== Animation Keyframes ====== */
+@keyframes fadeSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInCard {
+  to {
+    opacity: 1;
+  }
+}
+
+/* ========== Title Section ========== */
+.products-title {
+  text-align: center;
+  background: linear-gradient(90deg, #1D976C, #93F9B9);
+  color: white;
+  padding: 28px 0;
+  font-size: 38px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+  margin: 0;
+  animation: fadeSlideIn 1s ease-out forwards;
+  opacity: 0;
+  text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.25);
+  border-bottom: 4px solid rgba(255, 255, 255, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+/* ========== Category Buttons ========== */
+.category-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 30px 0;
+}
+
+.category-buttons button {
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  background: linear-gradient(135deg, #1D976C, #93F9B9);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease-in-out;
+  letter-spacing: 1px;
+  outline: none;
+}
+
+.category-buttons button:hover {
+  background: linear-gradient(135deg, #93F9B9, #1D976C);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+.category-buttons button:active {
+  transform: scale(0.97);
+}
+
+/* ====== Product Card ====== */
+.card {
+  width: 300px;
+  background: linear-gradient(135deg, #e0f7fa, #fff3e0);
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  animation: fadeInCard 0.6s ease forwards;
+  opacity: 0;
+  position: relative;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 36px rgba(0, 0, 0, 0.25);
+}
+
+/* ====== Product Image ====== */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+/* ====== Card Body ====== */
+.card-body {
+  padding: 18px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+
+/* ====== Text Content ====== */
+.card-body h2 {
+  font-size: 22px;
+  margin: 10px 0 6px;
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.card-body h3 {
+  font-size: 18px;
+  color: #00897b;
+  margin: 0;
+  font-weight: 700;
+}
+
+/* ====== Button Styles ====== */
+.btn {
+  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  display: inline-block;
+}
+
+/* View Details Button */
+.details-btn {
+  background-color: #c0f5a9; /* light lime green */
+  color: #1e3a1a;
+  text-decoration: none;
+  margin-bottom: 12px;
+  display: inline-block;
+  text-align: center;
+}
+
+.details-btn:hover {
+  background-color: #a3e635; /* more vibrant lime green */
+  color: #0f291e;
+}
+
+/* Button Group Layout */
+.btn-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* Add to Cart Button */
+.cart-btn {
+  background-color: #4ade80; /* mint green */
+  color: #064e3b;
+}
+
+.cart-btn:hover {
+  background-color: #22c55e; /* hover emerald */
+  color: #fff;
+}
+
+/* Buy Now Button */
+.buy-btn {
+  background-color: #16a34a; /* emerald green */
+  color: #ffffff;
+}
+
+.buy-btn:hover {
+  background-color: #15803d; /* darker emerald */
+  color: #e7ffe8;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+  }
+
+  .btn-group {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

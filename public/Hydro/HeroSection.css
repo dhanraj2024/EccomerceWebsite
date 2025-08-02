@@ -1,0 +1,77 @@
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 40px;
+  min-height: 70vh;
+  background: linear-gradient(to bottom right, #f5fff7, #e6ffe6);
+  text-align: center;
+  animation: fadeInScale 1.5s ease-out;
+}
+
+.hero-heading {
+  font-size: 48px;
+  font-weight: 900; /* Bold */
+  color: #323131;
+  margin-bottom: 20px;
+  animation: slideUp 1s ease forwards;
+}
+
+.hero-heading span {
+  color: #2ecc71;
+}
+
+.hero-description {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+      font-weight: 700;
+  font-size: 30px;
+  color: #010d0e;
+  animation: fadeIn 2s ease;
+}
+
+/* Animations */
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.hero-content {
+  max-width: 900px; /* Increase from default (e.g., 700px) */
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.hero-video{
+    height: 1000px;
+    width: 2000px;
+    margin-left: 25px;
+    padding-bottom: 800px;
+    margin-top: -150px;
+}
+

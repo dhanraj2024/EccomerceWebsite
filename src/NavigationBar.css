@@ -1,0 +1,108 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 40px;
+  background: linear-gradient(135deg, #38ef7d, #11998e);
+  color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  flex-wrap: wrap;
+
+}
+
+/* Logo Section */
+.logo-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-img {
+  height: 100px;
+  width: auto;
+  object-fit: contain;
+}
+
+.brand-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: white;
+  text-decoration: none;
+}
+
+/* Navigation Links Wrapper */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+/* Left-aligned links */
+.nav-left {
+  flex: 1;
+  justify-content: right;
+  margin-right: 300px;
+
+
+}
+
+/* Right-aligned links (Login/Signup) */
+.nav-right {
+  justify-content: flex-end;
+}
+
+/* General Link Styles */
+.nav-links a {
+  color: rgb(19, 42, 43);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 17px;
+  padding: 6px 10px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Underline on Hover */
+.nav-links a:not(.btn)::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: rgb(255, 255, 255);
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  transform: translateY(-2px);
+  color: #e0ffe6;
+}
+
+/* Button Styles */
+.btn {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 600;
+  background-color: rgb(192, 226, 195);
+  color: #11998e;
+  transition: all 0.3s ease;
+  border: 2px solid white;
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: white;
+  border-color: #e0ffe6;
+  transform: scale(1.05);
+}
